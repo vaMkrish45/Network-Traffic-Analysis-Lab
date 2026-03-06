@@ -95,3 +95,24 @@ Wireshark was used to analyze the packets and observe how different protocols wo
 
 Vamsi Krishna  
 Email: vamsikrishna2046@gmail.com
+
+## Packet Capture Screenshots
+
+### DNS Query Capture
+This screenshot shows DNS queries captured in Wireshark when resolving domain names.
+
+![DNS Capture](dns_capture.png)
+
+---
+
+### ARP Packet Capture
+This screenshot shows ARP packets where devices resolve IP addresses to MAC addresses in the local network.
+
+![ARP Capture](arp_capture.png)
+
+---
+
+### ICMP Packet Capture
+This screenshot shows ICMP echo request and reply packets generated during a ping test between Kali Linux and Windows.
+
+![ICMP Capture](icmp_capture.png)
